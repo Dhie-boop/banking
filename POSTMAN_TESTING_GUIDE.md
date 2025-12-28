@@ -88,7 +88,7 @@ if (pm.response.code === 200) {
 
 ---
 
-## 💳 **Account Management Testing**
+## **Account Management Testing**
 
 ### 3. Create Account
 **POST** `{{baseUrl}}/api/accounts/create`
@@ -135,7 +135,7 @@ Authorization: Bearer {{jwt_token}}
 
 ---
 
-## 💰 **Transaction Testing**
+## **Transaction Testing**
 
 ### 6. Deposit Money
 **POST** `{{baseUrl}}/api/transactions/deposit`
@@ -202,7 +202,7 @@ Authorization: Bearer {{jwt_token}}
 
 ---
 
-## 👨‍💼 **Admin Testing (Login as Admin First)**
+## **Admin Testing (Login as Admin First)**
 
 ### 10. Admin Login
 **POST** `{{baseUrl}}/api/auth/login`
@@ -233,7 +233,7 @@ Authorization: Bearer {{jwt_token}}
 
 ---
 
-## 🧪 **Testing Scenarios**
+## **Testing Scenarios**
 
 ### Error Testing Scenarios:
 
@@ -257,28 +257,28 @@ Authorization: Bearer {{jwt_token}}
 
 ---
 
-## 📊 **Postman Collection Structure**
+## **Postman Collection Structure**
 
 ```
 Banking System API/
-├── 🔐 Authentication/
+├── Authentication/
 │   ├── Register User
 │   ├── Login User
 │   └── Login Admin
-├── 💳 Account Management/
+├── Account Management/
 │   ├── Create Account
 │   ├── Get Account Details
 │   └── Get User Accounts
-├── 💰 Transactions/
+├── Transactions/
 │   ├── Deposit Money
 │   ├── Withdraw Money
 │   ├── Transfer Money
 │   └── Get Transaction History
-├── 👨‍💼 Admin Operations/
+├── Admin Operations/
 │   ├── Get All Users
 │   ├── Get All Transactions
 │   └── Manage User Status
-└── 🚨 Error Testing/
+└── Error Testing/
     ├── Invalid Authentication
     ├── Validation Errors
     └── Authorization Errors
@@ -286,7 +286,7 @@ Banking System API/
 
 ---
 
-## 🔄 **Automated Testing with Collection Runner**
+## **Automated Testing with Collection Runner**
 
 1. **Create Test Data Setup:**
    - Register multiple users
@@ -321,12 +321,10 @@ pm.test("Balance is updated correctly", function () {
 
 ---
 
-## 🎯 **Next Steps**
+## **Next Steps**
 
 1. **Import this collection** into Postman
 2. **Start with Authentication** flow
 3. **Test each module** sequentially
 4. **Verify error scenarios**
 5. **Run automated collection tests**
-
-**Happy Testing! 🚀**
